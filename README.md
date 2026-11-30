@@ -1,5 +1,7 @@
 # Anonymix
 
+> **Sunset:** Anonymix has been shut down. The backend has been deleted and the site now serves a static farewell page from `sunset/`. The source below is kept for reference only.
+
 Make mixtapes with friends. Anonymous submissions, themed rounds, real reactions.
 
 ## What is this?
